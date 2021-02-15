@@ -17,6 +17,7 @@ The instructions to construct your own LEMOLISH:
 LEGO® Architecture (Including two versions, basic and complete), step-by-step manuals, explanation of the gear mechanics driving the parts, tips and tricks
 
 Optics: tutorial on how to build and align LEMOLISH optics.
+**DISCLAIMER**: **LEMOLISH is not a toy!!** Its scientific performances are reached only through the use of moderate-power lasers which must be manipulated carefully.  
 
 Electronics: two ways to synchronize the EV3 brick to the cameras and lasers.
 
