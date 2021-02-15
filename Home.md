@@ -14,8 +14,7 @@ Find here the essentials to understand LEMOLISH, including the background info a
 
 ### How to build it 
 The instructions to construct your own LEMOLISH:
-LEGO® Architecture:
-Including two versions, step-by-step manuals, explanation of the gear mechanics driving the parts, tips and tricks
+LEGO® Architecture (Including two versions, basic and complete), step-by-step manuals, explanation of the gear mechanics driving the parts, tips and tricks
 
 Optics: tutorial on how to build and align LEMOLISH optics.
 
