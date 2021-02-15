@@ -7,9 +7,20 @@ LEMOLISH aims to make cleared organs imaging accessible to any laboratory/instit
 ![](https://user-images.githubusercontent.com/68242237/107936075-7be57900-6f82-11eb-8e26-cccdbda7931c.jpg)
 
 
-# It consists of three parts:
+## It consists of three parts:
 
-### How it works: Background info, Optical architecture, performance, limitations too.
+### How it works:
+Find here the essentials to understand LEMOLISH, including the background info about Lightsheet Microscopy and where LEMOLISH stands in terms of layout and applications, the optical architecture, the expected performance, and its limitations too.
+
+### How to build it 
+The instructions to construct your own LEMOLISH:
+LEGO® Architecture:
+Including two versions, step-by-step manuals, explanation of the gear mechanics driving the parts, tips and tricks
+
+Optics: tutorial on how to build and align LEMOLISH optics.
+
+Electronics: two ways to synchronize the EV3 brick to the cameras and lasers.
+
 ### Hot to buy parts
-### How to build it: Instructions to construct your LEMOLISH
+a purchase guide through the optics, electronics and LEGO®-based components, with core components and options.
 
