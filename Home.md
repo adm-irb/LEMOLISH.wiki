@@ -8,3 +8,8 @@ LEMOLISH aims to make cleared organs imaging accessible to any laboratory/instit
 
 
 # It consists of three parts:
+
+### How it works: Background info, Optical architecture, performance, limitations too.
+### Hot to buy parts
+### How to build it: Instructions to construct your LEMOLISH
+
