@@ -7,9 +7,9 @@ LEMOLISH aims to make cleared organs imaging accessible to any laboratory/instit
 ![](https://user-images.githubusercontent.com/68242237/107936075-7be57900-6f82-11eb-8e26-cccdbda7931c.jpg)
 
 
-## It consists of three parts:
+## It consists of three parts
 
-### How it works:
+### How it works
 Find here the essentials to understand LEMOLISH, including the background info about Lightsheet Microscopy and where LEMOLISH stands in terms of layout and applications, the optical architecture, the expected performance, and its limitations too.
 
 ### How to build it 
