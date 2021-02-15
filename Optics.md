@@ -1,1 +1,1 @@
-Details on the optical configuration and simple alignments.
+Details on the optical configuration and simple alignments (under construction)
