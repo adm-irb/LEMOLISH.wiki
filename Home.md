@@ -1,4 +1,4 @@
-# Welcome to the LEMOLISH wiki!
+# Welcome to the LEMOLISH wiki (under construction)!
 
 LEMOLISH is an open-source device, composed of easily accessible LEGO® and LEGO-MINDSTORMS® parts, simple optics and electronics, labware and software code. It is designed to enable 3D imaging of large (0.5-5cm) and optically cleared organs and organisms with lightsheet illumination and orthogonal camera-based detection. LEMOLISH is a LEGO®-based version of a SPIM (Single-Plane Illumination Microscope) that enables double sides detection with a horizontal layout.
 
