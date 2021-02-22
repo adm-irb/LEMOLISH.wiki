@@ -4,7 +4,7 @@ LEMOLISH is an open-source device, composed of easily accessible LEGO® and LEGO
 
 LEMOLISH aims to make cleared organs imaging accessible to any laboratory/institution for scientific imaging and advanced teaching, and offers an price tag starting below 2000 Euros.
 
-_**DISCLAIMER**: **LEMOLISH is not a toy!!** Its scientific performances are reached only through the use of moderate-power laser didodes which must be manipulated carefully._
+_**DISCLAIMER**: **LEMOLISH is not a toy!!** Its scientific performances are reached only through the use of moderate-power laser diodes which must be manipulated carefully._
 
 ![](https://user-images.githubusercontent.com/68242237/107936075-7be57900-6f82-11eb-8e26-cccdbda7931c.jpg)
 
